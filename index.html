@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KofBank Card — Experiência Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-brand">KOFBANK</div>
+    <div class="loader-bar-wrap"><div id="loader-bar"></div></div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav>
+      <span class="nav-logo">KOFBANK</span>
+      <ul class="nav-links">
+        <li><a href="#">Cartão</a></li>
+        <li><a href="#">Benefícios</a></li>
+        <li><a href="#">Solicitar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CANVAS FIXO (fundo) -->
+  <div id="canvas-wrap">
+    <canvas id="main-canvas"></canvas>
+  </div>
+
+  <!-- DARK OVERLAY -->
+  <div id="dark-overlay"></div>
+
+  <!-- MARQUEE 1 (prata) -->
+  <div class="marquee-wrap" id="marquee1">
+    <div class="marquee-inner">
+      <span>KOFBANK CARD &nbsp;·&nbsp; METAL PREMIUM &nbsp;·&nbsp; EXCLUSIVO &nbsp;·&nbsp; KOFBANK CARD &nbsp;·&nbsp; METAL PREMIUM &nbsp;·&nbsp; EXCLUSIVO &nbsp;·&nbsp;</span>
+      <span>KOFBANK CARD &nbsp;·&nbsp; METAL PREMIUM &nbsp;·&nbsp; EXCLUSIVO &nbsp;·&nbsp; KOFBANK CARD &nbsp;·&nbsp; METAL PREMIUM &nbsp;·&nbsp; EXCLUSIVO &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- MARQUEE 2 (black) -->
+  <div class="marquee-wrap" id="marquee2">
+    <div class="marquee-inner">
+      <span>BLACK CARD &nbsp;·&nbsp; ELITE &nbsp;·&nbsp; SEM LIMITES &nbsp;·&nbsp; BLACK CARD &nbsp;·&nbsp; ELITE &nbsp;·&nbsp; SEM LIMITES &nbsp;·&nbsp;</span>
+      <span>BLACK CARD &nbsp;·&nbsp; ELITE &nbsp;·&nbsp; SEM LIMITES &nbsp;·&nbsp; BLACK CARD &nbsp;·&nbsp; ELITE &nbsp;·&nbsp; SEM LIMITES &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- PAGE -->
+  <div id="page">
+
+    <!-- HERO: texto à direita, cartão aparece à esquerda ao rolar -->
+    <section id="hero">
+      <div class="hero-content">
+        <span class="label">001 / Apresentação</span>
+        <h1 class="hero-heading">
+          <div class="line"><span>O cartão</span></div>
+          <div class="line"><span>que define</span></div>
+          <div class="line"><span>seu padrão.</span></div>
+        </h1>
+        <p class="hero-sub">Gire. Explore. Descubra o que há por trás do metal.</p>
+      </div>
+      <div class="scroll-hint">
+        <span>Role para explorar</span>
+        <div class="arrow">↓</div>
+      </div>
+    </section>
+
+    <!-- SEC 1: texto esquerda → cartão direita -->
+    <section class="content-section" id="sec1">
+      <div class="sticky-text">
+        <div class="text-block left" id="tb1">
+          <span class="label">002 / Design</span>
+          <h2>Feito em metal.<br>Pensado em você.</h2>
+          <p>Cada detalhe do cartão prata foi projetado para transmitir sofisticação. Do peso ao toque, uma experiência que vai além do pagamento.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEC 2: texto direita → cartão esquerda -->
+    <section class="content-section" id="sec2">
+      <div class="sticky-text">
+        <div class="text-block right" id="tb2">
+          <span class="label">003 / Tecnologia</span>
+          <h2>Chip de última<br>geração.</h2>
+          <p>Tecnologia NFC integrada para pagamentos instantâneos. Segurança de nível bancário em cada transação, onde quer que você esteja.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEC 3: texto esquerda → cartão direita -->
+    <section class="content-section" id="sec3">
+      <div class="sticky-text">
+        <div class="text-block left" id="tb3">
+          <span class="label">004 / Benefícios</span>
+          <h2>Cashback em<br>tudo que importa.</h2>
+          <p>Acumule pontos em cada compra e converta em viagens, produtos e experiências únicas. Seu dinheiro trabalhando por você.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section" id="sec-stats">
+      <div class="stats-sticky">
+        <div class="stats-grid" id="stats-grid">
+          <div class="stat">
+            <div class="stat-num-wrap">
+              <span class="stat-number" data-val="5" data-dec="1">0</span>
+              <span class="stat-suf">%</span>
+            </div>
+            <span class="stat-lbl">Cashback restaurantes</span>
+          </div>
+          <div class="stat">
+            <div class="stat-num-wrap">
+              <span class="stat-number" data-val="2" data-dec="1">0</span>
+              <span class="stat-suf">%</span>
+            </div>
+            <span class="stat-lbl">Em todas as compras</span>
+          </div>
+          <div class="stat">
+            <div class="stat-num-wrap">
+              <span class="stat-number" data-val="0" data-dec="0">R$0</span>
+            </div>
+            <span class="stat-lbl">Anuidade no 1º ano</span>
+          </div>
+          <div class="stat">
+            <div class="stat-num-wrap">
+              <span class="stat-number" data-val="24" data-dec="0">0</span>
+              <span class="stat-suf">h</span>
+            </div>
+            <span class="stat-lbl">Suporte exclusivo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEC 4: transformação prata → preto (vídeo 2 começa) -->
+    <section class="content-section" id="sec4">
+      <div class="sticky-text">
+        <div class="text-block right" id="tb4">
+          <span class="label">005 / Evolução</span>
+          <h2>Pronto para<br>o próximo nível?</h2>
+          <p>O cartão Black KofBank não é apenas um upgrade. É uma declaração. Acesso a um mundo de privilégios que poucos conhecem.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEC 5: Black benefício 1 -->
+    <section class="content-section" id="sec5">
+      <div class="sticky-text">
+        <div class="text-block left" id="tb5">
+          <span class="label">006 / Black</span>
+          <h2>Salas VIP em<br>1.300 aeroportos.</h2>
+          <p>Acesso ilimitado às melhores salas VIP do mundo. Viaje com conforto e exclusividade em qualquer destino do planeta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEC 6: Black benefício 2 -->
+    <section class="content-section" id="sec6">
+      <div class="sticky-text">
+        <div class="text-block right" id="tb6">
+          <span class="label">007 / Black</span>
+          <h2>Concierge<br>24 horas.</h2>
+          <p>Um assistente pessoal disponível a qualquer hora. Reservas, ingressos, experiências exclusivas — tudo com uma ligação.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEC 7: Black benefício 3 -->
+    <section class="content-section" id="sec7">
+      <div class="sticky-text">
+        <div class="text-block left" id="tb7">
+          <span class="label">008 / Black</span>
+          <h2>Seguro viagem<br>global incluso.</h2>
+          <p>Cobertura completa em mais de 180 países. Emergências médicas, cancelamentos e muito mais — sem custo adicional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-section" id="sec-cta">
+      <div class="cta-sticky">
+        <div class="text-block right" id="tb-cta">
+          <span class="label">009 / Solicitar</span>
+          <h2>Seu cartão<br>te espera.</h2>
+          <p>Solicite agora e receba em até 5 dias úteis. Sem burocracia, sem complicação.</p>
+          <a href="#" class="cta-btn">Solicitar Cartão Black</a>
+          <span class="fine-print">Sujeito à análise de crédito. Consulte condições.</span>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page -->
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
