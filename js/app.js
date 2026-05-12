@@ -74,9 +74,8 @@ function draw() {
   const cw     = canvasEl.width  / dpr;
   const ch     = canvasEl.height / dpr;
 
-  // Fundo: branco para vídeo 1, escuro para vídeo 2
-  ctx.fillStyle = activeVideo === 1 ? "#f5f4f2" : "#0d0d0d";
-  ctx.fillRect(0, 0, cw, ch);
+  // Limpa com transparência — fundo do site aparece atrás do cartão
+  ctx.clearRect(0, 0, cw, ch);
 
   if (!img) return;
 
@@ -303,13 +302,11 @@ function initVideoSwap() {
     start: "top 55%",
     onEnter: () => {
       activeVideo = 2;
-      // Ativa modo escuro: fundo preto + textos claros
       document.body.classList.add("dark-mode");
       scheduleDraw();
     },
     onLeaveBack: () => {
       activeVideo = 1;
-      // Volta ao modo claro
       document.body.classList.remove("dark-mode");
       scheduleDraw();
     }

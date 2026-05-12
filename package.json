@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "description": "KofBank Card — scroll-driven 3D website",
   "scripts": {
-    "dev": "npx serve . --listen 3000 --open"
+    "dev": "npx serve . -l 3000"
   }
 }

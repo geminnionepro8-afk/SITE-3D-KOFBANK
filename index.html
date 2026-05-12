@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KofBank Card — Experiência Premium</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -13,7 +14,7 @@
 
   <!-- LOADER -->
   <div id="loader">
-    <div class="loader-brand">KOFBANK</div>
+    <img src="logo.png" alt="KofBank" class="loader-logo" />
     <div class="loader-bar-wrap"><div id="loader-bar"></div></div>
     <div id="loader-percent">0%</div>
   </div>
@@ -21,11 +22,13 @@
   <!-- HEADER -->
   <header class="site-header">
     <nav>
-      <span class="nav-logo">KOFBANK</span>
+      <a href="#" class="nav-logo-wrap">
+        <img src="logo.png" alt="KofBank" class="nav-logo-img" />
+      </a>
       <ul class="nav-links">
         <li><a href="#">Cartão</a></li>
         <li><a href="#">Benefícios</a></li>
-        <li><a href="#">Solicitar</a></li>
+        <li><a href="#" class="nav-cta">Solicitar</a></li>
       </ul>
     </nav>
   </header>
@@ -64,7 +67,7 @@
         <h1 class="hero-heading">
           <div class="line"><span>O cartão</span></div>
           <div class="line"><span>que define</span></div>
-          <div class="line"><span>seu padrão.</span></div>
+          <div class="line"><span>seu <span class="accent">padrão.</span></span></div>
         </h1>
         <p class="hero-sub">Gire. Explore. Descubra o que há por trás do metal.</p>
       </div>
